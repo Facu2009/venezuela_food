@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Venezuela Food Mendoza II — Auténtica Cocina Venezolana</title>
+  <meta name="description" content="El restaurante venezolano más auténtico de Mendoza. Arepas, tequeños y sabores caribeños en Maipú. Salón, delivery y take away." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <a href="#" class="nav__logo">VF<span>II</span></a>
+    <ul class="nav__links">
+      <li><a href="#concepto">Historia</a></li>
+      <li><a href="#menu">Menú</a></li>
+      <li><a href="#experiencia">Ambiente</a></li>
+      <li><a href="#opiniones">Reseñas</a></li>
+      <li><a href="#contacto" class="nav__cta">Reservar</a></li>
+    </ul>
+    <button class="nav__burger" id="burger" aria-label="Menú">
+      <span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#concepto" class="mm-link">Historia</a></li>
+      <li><a href="#menu" class="mm-link">Menú</a></li>
+      <li><a href="#experiencia" class="mm-link">Ambiente</a></li>
+      <li><a href="#opiniones" class="mm-link">Reseñas</a></li>
+      <li><a href="#contacto" class="mm-link">Contacto</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero__content">
+      <p class="hero__eyebrow">Maipú · Mendoza · Argentina</p>
+      <h1 class="hero__title">
+        Un pedazo<br />
+        <em>de Venezuela</em><br />
+        en Mendoza
+      </h1>
+      <p class="hero__sub">
+        Arepas artesanales, tequeños dorados y sabores que viajan directo desde Caracas hasta tu mesa.
+      </p>
+      <div class="hero__actions">
+        <a href="#contacto" class="btn btn--primary">Reservar mesa</a>
+        <a href="#menu" class="btn btn--ghost">Ver menú</a>
+      </div>
+    </div>
+    <div class="hero__visual">
+      <div class="hero__img-wrap">
+        <div class="hero__img-bg"></div>
+        <div class="hero__badge">
+          <span class="hero__badge-num">4.8</span>
+          <span class="hero__badge-star">★</span>
+          <span class="hero__badge-label">Google</span>
+        </div>
+      </div>
+      <div class="hero__float hero__float--1">Arepas</div>
+      <div class="hero__float hero__float--2">Tequeños</div>
+    </div>
+    <div class="hero__scroll">
+      <span>Descubrir</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- CONCEPTO / HISTORIA -->
+  <section class="concepto" id="concepto">
+    <div class="concepto__inner">
+      <div class="concepto__tag">Nuestra historia</div>
+      <h2 class="concepto__title">
+        Auténtico desde<br /><em>el primer día</em>
+      </h2>
+      <div class="concepto__body">
+        <p>
+          Venezuela Food Mendoza II nació con una convicción: en Mendoza faltaban sabores venezolanos verdaderos. No fusiones genéricas, no adaptaciones tibias — sino la cocina de Venezuela tal como es: abundante, colorida y llena de alma.
+        </p>
+        <p>
+          Ubicados en el complejo Caoba sobre Videla Castillo, en el corazón turístico de Maipú, somos hoy uno de los restaurantes venezolanos más recomendados de Mendoza. La gente llega por curiosidad y vuelve por costumbre.
+        </p>
+      </div>
+      <div class="concepto__stats">
+        <div class="stat">
+          <span class="stat__num">4.8</span>
+          <span class="stat__label">Puntuación Google</span>
+        </div>
+        <div class="stat__divider"></div>
+        <div class="stat">
+          <span class="stat__num">100%</span>
+          <span class="stat__label">Recetas originales</span>
+        </div>
+        <div class="stat__divider"></div>
+        <div class="stat">
+          <span class="stat__num">+500</span>
+          <span class="stat__label">Reseñas positivas</span>
+        </div>
+      </div>
+    </div>
+    <div class="concepto__visual">
+      <div class="concepto__img-block concepto__img-block--a">
+        <div class="img-placeholder img-placeholder--warm">
+          <span>Arepas artesanales</span>
+        </div>
+      </div>
+      <div class="concepto__img-block concepto__img-block--b">
+        <div class="img-placeholder img-placeholder--deep">
+          <span>Ambiente acogedor</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENÚ -->
+  <section class="menu" id="menu">
+    <div class="menu__header">
+      <div class="menu__tag">Menú</div>
+      <h2 class="menu__title">Lo que hacemos<br /><em>diferente</em></h2>
+    </div>
+
+    <div class="menu__tabs" id="menuTabs">
+      <button class="menu__tab menu__tab--active" data-tab="arepas">Arepas</button>
+      <button class="menu__tab" data-tab="snacks">Snacks & Tablas</button>
+      <button class="menu__tab" data-tab="bebidas">Bebidas</button>
+      <button class="menu__tab" data-tab="postres">Postres</button>
+    </div>
+
+    <div class="menu__panels">
+
+      <!-- AREPAS -->
+      <div class="menu__panel menu__panel--active" id="tab-arepas">
+        <div class="dish-grid">
+
+          <article class="dish">
+            <div class="dish__num">01</div>
+            <div class="dish__info">
+              <h3 class="dish__name">Reina Pepiada</h3>
+              <p class="dish__desc">Pollo mechado, palta cremosa y salsa suave. La arepa venezolana más icónica, auténtica y equilibrada.</p>
+            </div>
+            <div class="dish__tag">Clásica</div>
+          </article>
+
+          <article class="dish">
+            <div class="dish__num">02</div>
+            <div class="dish__info">
+              <h3 class="dish__name">Pabellón</h3>
+              <p class="dish__desc">Carne mechada, porotos negros, plátano frito y queso. El plato nacional de Venezuela en formato arepa.</p>
+            </div>
+            <div class="dish__tag">Nacional</div>
+          </article>
+
+          <article class="dish">
+            <div class="dish__num">03</div>
+            <div class="dish__info">
+              <h3 class="dish__name">La Argentina</h3>
+              <p class="dish__desc">Carne a la parrilla, tomate fresco, queso fundido y alioli. El encuentro entre dos culturas en un solo bocado.</p>
+            </div>
+            <div class="dish__tag">Fusión</div>
+          </article>
+
+        </div>
+        <p class="menu__note">Todas nuestras arepas son de harina de maíz precocida, crocantes por fuera y suaves por dentro. Porciones abundantes.</p>
+      </div>
+
+      <!-- SNACKS -->
+      <div class="menu__panel" id="tab-snacks">
+        <div class="dish-grid">
+
+          <article class="dish">
+            <div class="dish__num">01</div>
+            <div class="dish__info">
+              <h3 class="dish__name">Tequeños</h3>
+              <p class="dish__desc">Bastones de queso abundante envueltos en masa dorada y fritos. Acompañados de salsas tropicales artesanales.</p>
+            </div>
+            <div class="dish__tag">Estrella</div>
+          </article>
+
+          <article class="dish">
+            <div class="dish__num">02</div>
+            <div class="dish__info">
+              <h3 class="dish__name">Tequeyoyos</h3>
+              <p class="dish__desc">La versión generosa del tequeño clásico. Más queso, más masa, más satisfacción. Ideales para compartir.</p>
+            </div>
+            <div class="dish__tag">Grande</div>
+          </article>
+
+          <article class="dish">
+            <div class="dish__num">03</div>
+            <div class="dish__info">
+              <h3 class="dish__name">Tabla de Degustación</h3>
+              <p class="dish__desc">Selección de empanadas venezolanas, pasteles caribeños y tequeños para compartir en mesa.</p>
+            </div>
+            <div class="dish__tag">Para compartir</div>
+          </article>
+
+        </div>
+        <p class="menu__note">Los tequeños también están disponibles congelados para llevar a casa y disfrutar cuando quieras.</p>
+      </div>
+
+      <!-- BEBIDAS -->
+      <div class="menu__panel" id="tab-bebidas">
+        <div class="dish-grid">
+
+          <article class="dish">
+            <div class="dish__num">01</div>
+            <div class="dish__info">
+              <h3 class="dish__name">Jugos Tropicales</h3>
+              <p class="dish__desc">Guanábana, mango y guayaba frescos. Muchos clientes los prueban aquí por primera vez. Sabores que no se olvidan.</p>
+            </div>
+            <div class="dish__tag">Fresco</div>
+          </article>
+
+          <article class="dish">
+            <div class="dish__num">02</div>
+            <div class="dish__info">
+              <h3 class="dish__name">Papelón con Limón</h3>
+              <p class="dish__desc">La bebida venezolana por excelencia. Dulce, cítrica y perfecta para acompañar cualquier plato del menú.</p>
+            </div>
+            <div class="dish__tag">Tradicional</div>
+          </article>
+
+          <article class="dish">
+            <div class="dish__num">03</div>
+            <div class="dish__info">
+              <h3 class="dish__name">Cervezas Polar & Zulia</h3>
+              <p class="dish__desc">Importadas directamente. Las cervezas venezolanas más reconocidas, perfectas para cerrar la experiencia cultural.</p>
+            </div>
+            <div class="dish__tag">Venezuela</div>
+          </article>
+
+        </div>
+        <p class="menu__note">También contamos con vinos mendocinos seleccionados y gaseosas tradicionales.</p>
+      </div>
+
+      <!-- POSTRES -->
+      <div class="menu__panel" id="tab-postres">
+        <div class="dish-grid">
+
+          <article class="dish">
+            <div class="dish__num">01</div>
+            <div class="dish__info">
+              <h3 class="dish__name">Tres Leches</h3>
+              <p class="dish__desc">Bizcochuelo húmedo preparado con tres tipos de leche. Suave, delicado y profundamente venezolano.</p>
+            </div>
+            <div class="dish__tag">Clásico</div>
+          </article>
+
+          <article class="dish">
+            <div class="dish__num">02</div>
+            <div class="dish__info">
+              <h3 class="dish__name">Quesillo</h3>
+              <p class="dish__desc">El flan caramelizado venezolano. Textura sedosa, sabor suave y ese toque de caramelo que equilibra todo.</p>
+            </div>
+            <div class="dish__tag">Casero</div>
+          </article>
+
+        </div>
+        <p class="menu__note">La comida llena mucho, pero igual terminarás pidiendo postre. Así nos lo dicen todos.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- EXPERIENCIA / AMBIENTE -->
+  <section class="experiencia" id="experiencia">
+    <div class="experiencia__left">
+      <div class="experiencia__tag">La experiencia</div>
+      <h2 class="experiencia__title">
+        Más que comida,<br /><em>una cultura</em>
+      </h2>
+      <p class="experiencia__body">
+        Desde que entrás, el ambiente te envuelve. Decoración tropical, colores cálidos, detalles venezolanos en cada rincón. Música tranquila, iluminación cuidada y un espacio que funciona tanto en interior como en exterior.
+      </p>
+      <p class="experiencia__body">
+        Nuestro equipo explica cada plato, recomienda combinaciones y acompaña a quienes descubren la gastronomía venezolana por primera vez. La hospitalidad es parte de la receta.
+      </p>
+      <ul class="experiencia__list">
+        <li>
+          <span class="exp-icon">◎</span>
+          <span>Salón interior y espacio exterior</span>
+        </li>
+        <li>
+          <span class="exp-icon">◎</span>
+          <span>Decoración tropical auténtica</span>
+        </li>
+        <li>
+          <span class="exp-icon">◎</span>
+          <span>Atención personalizada y cálida</span>
+        </li>
+        <li>
+          <span class="exp-icon">◎</span>
+          <span>Ambiente familiar y relajado</span>
+        </li>
+      </ul>
+    </div>
+    <div class="experiencia__right">
+      <div class="exp-mosaic">
+        <div class="exp-tile exp-tile--a">
+          <div class="img-placeholder img-placeholder--tropical">
+            <span>Interior caribeño</span>
+          </div>
+        </div>
+        <div class="exp-tile exp-tile--b">
+          <div class="img-placeholder img-placeholder--amber">
+            <span>Tequeños dorados</span>
+          </div>
+        </div>
+        <div class="exp-tile exp-tile--c">
+          <div class="img-placeholder img-placeholder--rust">
+            <span>Pabellón arepa</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OPINIONES -->
+  <section class="opiniones" id="opiniones">
+    <div class="opiniones__header">
+      <div class="opiniones__tag">Lo que dicen</div>
+      <div class="opiniones__rating">
+        <span class="rating__num">4.8</span>
+        <div class="rating__stars">★★★★★</div>
+        <span class="rating__base">en Google Maps</span>
+      </div>
+    </div>
+    <div class="reviews">
+
+      <div class="review">
+        <p class="review__text">
+          "Las arepas son increíbles, porciones abundantísimas. Los tequeños son lo mejor que probé en mucho tiempo. Ya volvimos tres veces."
+        </p>
+        <div class="review__author">
+          <span class="review__name">Valentina M.</span>
+          <span class="review__stars">★★★★★</span>
+        </div>
+      </div>
+
+      <div class="review">
+        <p class="review__text">
+          "Fuimos después de las bodegas en Maipú buscando algo distinto al asado. Encontramos exactamente eso. Auténtico, sabroso y con una atención excelente."
+        </p>
+        <div class="review__author">
+          <span class="review__name">Rodrigo A.</span>
+          <span class="review__stars">★★★★★</span>
+        </div>
+      </div>
+
+      <div class="review">
+        <p class="review__text">
+          "El jugo de guanábana lo probé por primera vez acá. Y el Pabellón arepa… brutal. Totalmente diferente a todo lo que hay en Mendoza."
+        </p>
+        <div class="review__author">
+          <span class="review__name">Camila R.</span>
+          <span class="review__stars">★★★★★</span>
+        </div>
+      </div>
+
+      <div class="review">
+        <p class="review__text">
+          "El local transmite una calidez distinta. Te explican todo, recomiendan, y la comida supera las expectativas. Precio-calidad inmejorable."
+        </p>
+        <div class="review__author">
+          <span class="review__name">Matías L.</span>
+          <span class="review__stars">★★★★★</span>
+        </div>
+      </div>
+
+    </div>
+    <div class="opiniones__keywords">
+      <span class="kw">Abundante</span>
+      <span class="kw">Auténtico</span>
+      <span class="kw">Sabroso</span>
+      <span class="kw">Distinto</span>
+      <span class="kw">Excelente atención</span>
+    </div>
+  </section>
+
+  <!-- CONTACTO / HORARIOS -->
+  <section class="contacto" id="contacto">
+    <div class="contacto__inner">
+      <div class="contacto__col">
+        <div class="contacto__tag">Visitanos</div>
+        <h2 class="contacto__title">Encontranos<br /><em>en Maipú</em></h2>
+        <div class="info-block">
+          <div class="info-item">
+            <span class="info-label">Dirección</span>
+            <span class="info-val">Videla Castillo 1948<br />Complejo Caoba, Maipú, Mendoza</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Teléfono / WhatsApp</span>
+            <a href="https://wa.me/5492617042222" class="info-val info-link" target="_blank">+54 261 704-2222</a>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Modalidades</span>
+            <span class="info-val">Salón · Delivery · Take Away · Retiro en vereda</span>
+          </div>
+        </div>
+        <a href="https://wa.me/5492617042222" class="btn btn--primary" target="_blank">Reservar por WhatsApp</a>
+      </div>
+
+      <div class="contacto__col">
+        <div class="horarios-card">
+          <h3 class="horarios__title">Horarios</h3>
+          <ul class="horarios__list">
+            <li class="horarios__item">
+              <span class="dia">Martes – Viernes</span>
+              <span class="turno">Noche</span>
+            </li>
+            <li class="horarios__item">
+              <span class="dia">Sábado</span>
+              <span class="turno">Mediodía y Noche</span>
+            </li>
+            <li class="horarios__item">
+              <span class="dia">Domingo</span>
+              <span class="turno">Mediodía</span>
+            </li>
+            <li class="horarios__item horarios__item--closed">
+              <span class="dia">Lunes</span>
+              <span class="turno turno--closed">Cerrado</span>
+            </li>
+          </ul>
+        </div>
+        <div class="map-container">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3350.8!2d-68.8!3d-32.99!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzLCsDU5JzI0LjAiUyA2OMKwNDgnMDAuMCJX!5e0!3m2!1ses!2sar!4v1620000000000!5m2!1ses!2sar"
+            width="100%"
+            height="200"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Ubicación Venezuela Food Mendoza II"
+          ></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <span class="footer__logo">Venezuela Food<em> Mendoza II</em></span>
+          <p class="footer__tagline">Auténtica cocina venezolana en el corazón de Maipú.</p>
+        </div>
+        <div class="footer__social">
+          <a href="https://instagram.com" target="_blank" aria-label="Instagram" class="social-link">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+              <circle cx="12" cy="12" r="4"/>
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+            </svg>
+          </a>
+          <a href="https://wa.me/5492617042222" target="_blank" aria-label="WhatsApp" class="social-link">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2025 Venezuela Food Mendoza II. Videla Castillo 1948, Maipú, Mendoza.</span>
+        <span>Cocina venezolana auténtica.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
